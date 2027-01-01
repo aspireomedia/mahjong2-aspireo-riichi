@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aspireo Riichi | Neon Mahjong Bar and Live Table Availability Website Template</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Aspireo Riichi: a dark neon mahjong bar website template with a live table availability board, tournaments, leaderboard and classes. Sample demo site.">
+<script>document.documentElement.className='js'</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<header class="nav" id="nav"><div class="nav__in wrap">
+  <a class="brand" href="#top"><span class="lg"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1"/><circle cx="15" cy="9" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="9" cy="15" r="1"/><circle cx="15" cy="15" r="1"/></svg></span>Aspireo Riichi</a>
+  <nav class="nav__links" aria-label="Primary"><a href="#board">Tables</a><a href="#events">Tournaments</a><a href="#league">League</a><a href="#learn">Learn</a><a href="#bar">Bar</a></nav>
+  <a class="btn btn--n" href="#board">Reserve a seat</a><button class="burger" aria-label="Menu"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-9M12 20V4M19 20v-6M3 20h18"/></svg></button>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap hero__g">
+  <div class="hero__t">
+    <p class="pill"><i></i>Tables open now · PIK, Jakarta Utara</p>
+    <h1>Riichi nights.<br><span>Neon lights.</span></h1>
+    <p class="lead">A late night mahjong bar for people who take the game seriously and the evening lightly. Pick a seat on the live board and we will keep it warm.</p>
+    <div class="hero__b"><a class="btn btn--n" href="#board">Open the table board</a><a class="btn btn--l" href="#events">See tournaments</a></div>
+    <ul class="hero__m"><li><b data-count="10" data-suf="">0</b><span>auto tables</span></li><li><b data-count="2" data-suf="">0</b><span>private rooms</span></li><li><b data-count="1" data-suf="am">0</b><span>last call</span></li></ul>
+  </div>
+  <div class="hero__i"><img class="c1" src="https://images.pexels.com/photos/34222069/pexels-photo-34222069.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Pile of mahjong tiles seen from above"><img class="c2" src="https://images.pexels.com/photos/2599246/pexels-photo-2599246.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Neon bar sign glowing in a dark room"><img class="c3" src="https://images.pexels.com/photos/36366519/pexels-photo-36366519.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Two cocktails on a dark bar"></div>
+</div></section>
+
+<div class="mq" aria-hidden="true"><div class="mq__t"><span>Riichi</span><span>Hong Kong</span><span>Taiwanese</span><span>Singapore</span><span>Beginners welcome</span><span>Late night ramen</span><span>Riichi</span><span>Hong Kong</span><span>Taiwanese</span><span>Singapore</span><span>Beginners welcome</span><span>Late night ramen</span></div></div>
+
+<section class="board" id="board"><div class="wrap">
+  <div class="sec rv"><p class="tag">Live table board</p><h2>Tap free cells to reserve.</h2><p>Each row is a table, each column an hour. Pick one table and a run of hours. Availability is sample data and changes by day.</p></div>
+  <div class="bd rv">
+    <div class="bd__top"><div class="dsel" id="dsel"></div><ul class="lg3"><li><i class="f"></i>Free</li><li><i class="s"></i>Yours</li><li><i class="t"></i>Taken</li></ul></div>
+    <div class="grid" id="grid" role="grid"></div>
+    <div class="bd__sum"><div><p class="l">Your reservation</p><p class="v" id="sv">Nothing selected yet</p></div><div class="bd__p"><span class="l">Total</span><b id="sp">Rp 0</b></div><button class="btn btn--n" id="go" type="button">Reserve seats</button></div>
+    <p class="demo" id="msg">Demo only. Nothing is saved or sent. Rates: Tables Rp 75.000/h, Private rooms Rp 150.000/h.</p>
+  </div>
+</div></section>
+
+<section class="ev" id="events"><div class="wrap">
+  <div class="sec rv"><p class="tag tag--c">Tournaments</p><h2>Sit down. Shuffle up.</h2></div>
+  <div class="ev__g" id="evg"></div>
+</div></section>
+
+<section class="lb" id="league"><div class="wrap lb__g">
+  <div class="rv"><p class="tag">House league</p><h2>The Riichi ladder.</h2><p>Every Thursday hand counts. Climb the board and win free hours, drinks and a name on our neon wall.</p>
+    <div class="tabs" data-t="#lbp" role="tablist"><button class="is-on" data-k="m" role="tab" aria-selected="true">This month</button><button data-k="a" role="tab" aria-selected="false">All time</button></div>
+    <img class="lb__i" src="https://images.pexels.com/photos/38001931/pexels-photo-38001931.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Mahjong tiles with red wind characters"></div>
+  <div class="rv" id="lbp"><table class="tb" data-p="m"><thead><tr><th>#</th><th>Player</th><th>Games</th><th>Win</th><th>Pts</th></tr></thead><tbody id="tm"></tbody></table><table class="tb" data-p="a" hidden><thead><tr><th>#</th><th>Player</th><th>Games</th><th>Win</th><th>Pts</th></tr></thead><tbody id="ta"></tbody></table><p class="smp">Sample players and scores for illustration.</p></div>
+</div></section>
+
+<section class="learn" id="learn"><div class="wrap">
+  <div class="sec rv"><p class="tag tag--c">Learn the game</p><h2>From first tile to first win.</h2></div>
+  <div class="learn__g">
+    <article class="lv rv"><span class="lv__n">Lv 1</span><h3>Tile Basics</h3><p>Suits, honors and how a hand is built. Two hours, a tile set for every pair.</p><ul><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Tuesdays, 18.30</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8L3 12z"/><circle cx="7.5" cy="8.5" r="1.3"/></svg>Rp 120.000</li></ul></article>
+    <article class="lv rv"><span class="lv__n">Lv 2</span><h3>Riichi Rules</h3><p>Yaku, riichi calls, scoring and the table manners that make you a welcome regular.</p><ul><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Thursdays, 18.30</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8L3 12z"/><circle cx="7.5" cy="8.5" r="1.3"/></svg>Rp 180.000</li></ul></article>
+    <article class="lv lv--h rv"><span class="lv__n">Lv 3</span><h3>Table Tactics</h3><p>Defence, reading discards and endgame math with our house champion.</p><ul><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Saturdays, 15.00</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8L3 12z"/><circle cx="7.5" cy="8.5" r="1.3"/></svg>Rp 250.000</li></ul></article>
+  </div>
+</div></section>
+
+<section class="bar" id="bar"><div class="wrap">
+  <div class="sec rv"><p class="tag">Bar and kitchen</p><h2>Fuel for the long hand.</h2></div>
+  <div class="bento">
+    <figure class="b1 rv"><img src="https://images.pexels.com/photos/36366519/pexels-photo-36366519.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Two cocktails with citrus garnish"><figcaption><b>Jade Sour</b><span>Gin, green tea, lime. Rp 78.000</span></figcaption></figure>
+    <figure class="b2 rv"><img src="https://images.pexels.com/photos/30682903/pexels-photo-30682903.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Plates of grilled skewers"><figcaption><b>Yakitori Set</b><span>Six skewers, tare glaze. Rp 68.000</span></figcaption></figure>
+    <figure class="b3 rv"><img src="https://images.pexels.com/photos/15837551/pexels-photo-15837551.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Lantern lit izakaya street at night"><figcaption><b>Late night ramen</b><span>Until 01.00. Rp 62.000</span></figcaption></figure>
+    <figure class="b4 rv"><img src="https://images.pexels.com/photos/7590691/pexels-photo-7590691.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Pink open sign hanging in a door"><figcaption><b>Kitchen open</b><span>Until 01.00</span></figcaption></figure>
+  </div><p class="smp">Sample menu and prices for illustration.</p>
+</div></section>
+
+<section class="cta"><div class="wrap"><div class="cta__b rv"><h2>Bring three friends. We will bring the tiles.</h2><p>Birthday, office night or a first date with a twist. Book a private room and we handle the rest.</p><div class="hero__b"><a class="btn btn--n" href="#board">Reserve a seat</a><a class="btn btn--l" href="#top">Back to top</a></div></div></div></section>
+</main>
+
+<footer class="foot"><div class="wrap"><div><p class="brand"><span class="lg"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1"/><circle cx="15" cy="9" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="9" cy="15" r="1"/><circle cx="15" cy="15" r="1"/></svg></span>Aspireo Riichi</p><p>Jl. Pantai Indah Kapuk Boulevard, Jakarta Utara. Open 18.00 to 01.00, closed Mondays. Sample address.</p></div><p>Demo website template by Aspireo Media · Sample content for illustration only</p></div></footer>
+<script src="app.js"></script>
+</body>
+</html>
